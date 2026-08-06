@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Candy Rain: Noche Mágica</title>
+
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+</head>
+
+<body>
+
+  <!-- JUEGO PRINCIPAL -->
+  <main id="game" class="game">
+
+    <!-- INFORMACIÓN DEL JUEGO -->
+    <header class="hud">
+
+      <div>
+        <small>NIVEL</small>
+        <strong id="level">1</strong>
+      </div>
+
+      <div>
+        <small>PUNTOS</small>
+        <strong id="score">0</strong>
+      </div>
+
+      <div>
+        <small>MOVIMIENTOS</small>
+        <strong id="moves">18</strong>
+      </div>
+
+      <div class="goal">
+        <small>META</small>
+        <strong id="target">700</strong>
+      </div>
+
+      <button
+        id="soundButton"
+        title="Activar o desactivar sonido"
+      >
+        🔊
+      </button>
+
+      <button
+        id="pauseButton"
+        title="Pausar juego"
+      >
+        ⏸
+      </button>
+
+    </header>
+
+    <!-- ESCENARIO -->
+    <section class="world">
+
+      <div class="moon">🌙</div>
+
+      <div class="cloud cloud-1"></div>
+      <div class="cloud cloud-2"></div>
+
+      <div class="castle">♜</div>
+
+      <!-- ZONA DEL TABLERO -->
+      <div class="board-area">
+
+        <p id="message">
+          Forma grupos de 3 figuras iguales.
+        </p>
+
+        <!-- JavaScript crea aquí el tablero -->
+        <div
+          id="board"
+          class="board"
+        ></div>
+
+      </div>
+
+      <!-- BOTÓN PARA MOSTRAR UNA PISTA -->
+      <button
+        id="hintButton"
+        class="hint"
+        title="Mostrar pista"
+      >
+        💡
+      </button>
+
+    </section>
+
+    <!-- PRÓXIMO PREMIO -->
+    <footer class="unlock-panel">
+
+      <span>
+        🔓 PRÓXIMO DESBLOQUEO
+      </span>
+
+      <strong id="unlockText">
+        Nivel 2: mariposa mágica 🦋
+      </strong>
+
+    </footer>
+
+  </main>
+
+  <!-- PANTALLA DE INICIO -->
+  <section
+    id="startScreen"
+    class="screen start-screen"
+  >
+
+    <div class="start-card">
+
+      <div class="logo-icons">
+        💖 🌙 ⭐
+      </div>
+
+      <h1>Candy Rain</h1>
+
+      <h2>Noche Mágica</h2>
+
+      <p>
+        Combina figuras y llena el cielo
+        de estrellas.
+      </p>
+
+      <button id="playButton">
+        JUGAR
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- PANTALLA DEL TUTORIAL -->
+  <section
+    id="tutorial"
+    class="screen hidden"
+  >
+
+    <div class="tutorial-card">
+
+      <div class="teacher">
+        🍬
+      </div>
+
+      <div>
+
+        <h2>
+          ¡Combina figuras iguales!
+        </h2>
+
+        <p>
+          Selecciona una figura y después
+          otra que esté a su lado para
+          formar un grupo de 3.
+        </p>
+
+      </div>
+
+      <button id="tutorialButton">
+        ENTENDIDO
+      </button>
+
+    </div>
+
+    <div class="hand">
+      👇
+    </div>
+
+  </section>
+
+  <!-- RESULTADO DEL NIVEL -->
+  <section
+    id="resultScreen"
+    class="screen result-screen hidden"
+  >
+
+    <div class="result-card">
+
+      <div
+        id="resultStars"
+        class="result-stars"
+      >
+        ☆☆☆
+      </div>
+
+      <h2 id="resultTitle">
+        ¡Ganaste!
+      </h2>
+
+      <p id="resultMessage"></p>
+
+      <div class="final-score">
+
+        Puntos obtenidos:
+
+        <strong id="finalScore">
+          0
+        </strong>
+
+      </div>
+
+      <button id="continueButton">
+        SIGUIENTE NIVEL
+      </button>
+
+      <button
+        id="newGameButton"
+        class="secondary"
+      >
+        NUEVA PARTIDA
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- PANTALLA DE PAUSA -->
+  <section
+    id="pauseScreen"
+    class="screen hidden"
+  >
+
+    <div class="result-card">
+
+      <h2>
+        Juego pausado
+      </h2>
+
+      <p>
+        Tu partida está esperando.
+      </p>
+
+      <button id="resumeButton">
+        CONTINUAR
+      </button>
+
+      <button
+        id="restartButton"
+        class="secondary"
+      >
+        REINICIAR NIVEL
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- MENSAJE EXCELENTE -->
+  <div
+    id="sweetText"
+    class="sweet-text"
+  ></div>
+
+  <!-- CONEXIÓN CON JAVASCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>
